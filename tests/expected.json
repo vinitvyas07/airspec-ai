@@ -1,0 +1,731 @@
+[
+  {
+    "text": "50 SCD diffusers with a 24 × 24 in. face, 315 CFM per unit, an explicitly allowed 1% airflow tolerance and a maximum sound rating of NC 25.",
+    "fields": {
+      "family": "SCD",
+      "qty": 50,
+      "width": 24,
+      "height": 24,
+      "neck": null,
+      "cfm": "315",
+      "basis": "per_unit",
+      "tolerance": "1",
+      "max_nc": 25,
+      "max_pressure": null,
+      "min_throw": null
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      7
+    ]
+  },
+  {
+    "text": "40 SPD diffusers with a 24 x 24 in. face, 350 CFM per unit, 2% airflow tolerance, maximum NC 27, maximum total pressure of 0.120 in. w.g. and minimum T50 throw of 10 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 40,
+      "width": 24,
+      "height": 24,
+      "neck": null,
+      "cfm": "350",
+      "basis": "per_unit",
+      "tolerance": "2",
+      "max_nc": 27,
+      "max_pressure": "0.120",
+      "min_throw": "10"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      19
+    ]
+  },
+  {
+    "text": "50 SCD diffusers, 24 x 24 in. face, 315 CFM each, 0% airflow tolerance, maximum NC 25.",
+    "fields": {
+      "family": "SCD",
+      "qty": 50,
+      "width": 24,
+      "height": 24,
+      "neck": null,
+      "cfm": "315",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 25,
+      "max_pressure": null,
+      "min_throw": null
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": []
+  },
+  {
+    "text": "12 SCD diffusers, 24 x 24 in. face, 8 inch neck, 315 CFM each, 12% airflow tolerance, maximum NC 26.",
+    "fields": {
+      "family": "SCD",
+      "qty": 12,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "315",
+      "basis": "per_unit",
+      "tolerance": "12",
+      "max_nc": 26,
+      "max_pressure": null,
+      "min_throw": null
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "text": "2 SCD diffusers, 24 x 24 in. face, 628 CFM total, NC 22.",
+    "fields": {
+      "family": "SCD",
+      "qty": 2,
+      "width": 24,
+      "height": 24,
+      "neck": null,
+      "cfm": "628",
+      "basis": "total",
+      "tolerance": "0",
+      "max_nc": 22,
+      "max_pressure": null,
+      "min_throw": null
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      7
+    ]
+  },
+  {
+    "text": "20 SCD diffusers, 24 x 24 in. face, 314 CFM and NC 25.",
+    "fields": {
+      "family": "SCD",
+      "qty": 20,
+      "width": 24,
+      "height": 24,
+      "neck": null,
+      "cfm": "314",
+      "basis": null,
+      "tolerance": "0",
+      "max_nc": 25,
+      "max_pressure": null,
+      "min_throw": null
+    },
+    "warnings": false,
+    "missing": [
+      "basis"
+    ],
+    "hits": null
+  },
+  {
+    "text": "3 SPD diffusers, 24 x 24 in. face, 235 CFM each. Limit NC 28.",
+    "fields": {
+      "family": "SPD",
+      "qty": 3,
+      "width": 24,
+      "height": 24,
+      "neck": null,
+      "cfm": "235",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 28,
+      "max_pressure": null,
+      "min_throw": null
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": []
+  },
+  {
+    "text": "100 SPD diffusers, 24 x 24 in. face, 314 CFM per unit, maximum NC 23.",
+    "fields": {
+      "family": "SPD",
+      "qty": 100,
+      "width": 24,
+      "height": 24,
+      "neck": null,
+      "cfm": "314",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 23,
+      "max_pressure": null,
+      "min_throw": null
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      18
+    ]
+  },
+  {
+    "text": "40 SPD diffusers, 24 x 24 in. face, 350 CFM per unit, 2% airflow tolerance, maximum NC 27, maximum total pressure of 0.110 in. w.g. and minimum T50 throw of 10 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 40,
+      "width": 24,
+      "height": 24,
+      "neck": null,
+      "cfm": "350",
+      "basis": "per_unit",
+      "tolerance": "2",
+      "max_nc": 27,
+      "max_pressure": "0.110",
+      "min_throw": "10"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": []
+  },
+  {
+    "text": "10 SPD diffusers with 24 x 24 in. face, 314 CFM each, 8 inch neck and NC 23.",
+    "fields": {
+      "family": "SPD",
+      "qty": 10,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "314",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 23,
+      "max_pressure": null,
+      "min_throw": null
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      18
+    ]
+  },
+  {
+    "text": "1 SCD diffuser 24x24, 279 CFM",
+    "fields": {
+      "family": "SCD",
+      "qty": 1,
+      "width": 24,
+      "height": 24,
+      "neck": null,
+      "cfm": "279",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": null,
+      "max_pressure": null,
+      "min_throw": null
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      6
+    ]
+  },
+  {
+    "text": "25 SPD diffusers, 24 x 24 in. face, 500 L/s per unit, NC 25",
+    "fields": {
+      "family": "SPD",
+      "qty": 25,
+      "width": 24,
+      "height": 24,
+      "neck": null,
+      "cfm": null,
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 25,
+      "max_pressure": null,
+      "min_throw": null
+    },
+    "warnings": true,
+    "missing": [
+      "cfm"
+    ],
+    "hits": null
+  },
+  {
+    "text": "300 CFM per unit across 5 SCD diffusers, face 12 x 24 in.",
+    "fields": {
+      "family": "SCD",
+      "qty": 5,
+      "width": 12,
+      "height": 24,
+      "neck": null,
+      "cfm": "300",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": null,
+      "max_pressure": null,
+      "min_throw": null
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": []
+  },
+  {
+    "text": "4 SCD diffusers, 24 x 24 in. face, 6 inch neck, 176 CFM each, NC 19, maximum total pressure 0.076 in. w.g. and minimum T50 throw 7 ft.",
+    "fields": {
+      "family": "SCD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 6,
+      "cfm": "176",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 19,
+      "max_pressure": "0.076",
+      "min_throw": "7"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      1
+    ]
+  },
+  {
+    "text": "4 SCD diffusers, 24 x 24 in. face, 6 inch neck, 196 CFM each, NC 22, maximum total pressure 0.094 in. w.g. and minimum T50 throw 7 ft.",
+    "fields": {
+      "family": "SCD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 6,
+      "cfm": "196",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 22,
+      "max_pressure": "0.094",
+      "min_throw": "7"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      2
+    ]
+  },
+  {
+    "text": "4 SCD diffusers, 24 x 24 in. face, 6 inch neck, 235 CFM each, NC 28, maximum total pressure 0.135 in. w.g. and minimum T50 throw 8 ft.",
+    "fields": {
+      "family": "SCD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 6,
+      "cfm": "235",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 28,
+      "max_pressure": "0.135",
+      "min_throw": "8"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      3
+    ]
+  },
+  {
+    "text": "4 SCD diffusers, 24 x 24 in. face, 6 inch neck, 274 CFM each, NC 33, maximum total pressure 0.183 in. w.g. and minimum T50 throw 9 ft.",
+    "fields": {
+      "family": "SCD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 6,
+      "cfm": "274",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 33,
+      "max_pressure": "0.183",
+      "min_throw": "9"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      4
+    ]
+  },
+  {
+    "text": "4 SCD diffusers, 24 x 24 in. face, 6 inch neck, 314 CFM each, NC 37, maximum total pressure 0.239 in. w.g. and minimum T50 throw 9 ft.",
+    "fields": {
+      "family": "SCD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 6,
+      "cfm": "314",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 37,
+      "max_pressure": "0.239",
+      "min_throw": "9"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      5
+    ]
+  },
+  {
+    "text": "4 SCD diffusers, 24 x 24 in. face, 8 inch neck, 279 CFM each, NC 19, maximum total pressure 0.065 in. w.g. and minimum T50 throw 9 ft.",
+    "fields": {
+      "family": "SCD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "279",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 19,
+      "max_pressure": "0.065",
+      "min_throw": "9"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      6
+    ]
+  },
+  {
+    "text": "4 SCD diffusers, 24 x 24 in. face, 8 inch neck, 314 CFM each, NC 22, maximum total pressure 0.082 in. w.g. and minimum T50 throw 9 ft.",
+    "fields": {
+      "family": "SCD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "314",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 22,
+      "max_pressure": "0.082",
+      "min_throw": "9"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      7
+    ]
+  },
+  {
+    "text": "4 SCD diffusers, 24 x 24 in. face, 8 inch neck, 349 CFM each, NC 26, maximum total pressure 0.102 in. w.g. and minimum T50 throw 10 ft.",
+    "fields": {
+      "family": "SCD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "349",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 26,
+      "max_pressure": "0.102",
+      "min_throw": "10"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      8
+    ]
+  },
+  {
+    "text": "4 SCD diffusers, 24 x 24 in. face, 8 inch neck, 419 CFM each, NC 31, maximum total pressure 0.146 in. w.g. and minimum T50 throw 11 ft.",
+    "fields": {
+      "family": "SCD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "419",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 31,
+      "max_pressure": "0.146",
+      "min_throw": "11"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      9
+    ]
+  },
+  {
+    "text": "4 SCD diffusers, 24 x 24 in. face, 8 inch neck, 489 CFM each, NC 36, maximum total pressure 0.199 in. w.g. and minimum T50 throw 12 ft.",
+    "fields": {
+      "family": "SCD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "489",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 36,
+      "max_pressure": "0.199",
+      "min_throw": "12"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      10
+    ]
+  },
+  {
+    "text": "4 SCD diffusers, 24 x 24 in. face, 8 inch neck, 558 CFM each, NC 40, maximum total pressure 0.26 in. w.g. and minimum T50 throw 12 ft.",
+    "fields": {
+      "family": "SCD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "558",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 40,
+      "max_pressure": "0.26",
+      "min_throw": "12"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      11
+    ]
+  },
+  {
+    "text": "4 SPD diffusers, 24 x 24 in. face, 6 inch neck, 176 CFM each, NC 19, maximum total pressure 0.053 in. w.g. and minimum T50 throw 7 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 6,
+      "cfm": "176",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 19,
+      "max_pressure": "0.053",
+      "min_throw": "7"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      12
+    ]
+  },
+  {
+    "text": "4 SPD diffusers, 24 x 24 in. face, 6 inch neck, 196 CFM each, NC 22, maximum total pressure 0.065 in. w.g. and minimum T50 throw 7 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 6,
+      "cfm": "196",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 22,
+      "max_pressure": "0.065",
+      "min_throw": "7"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      13
+    ]
+  },
+  {
+    "text": "4 SPD diffusers, 24 x 24 in. face, 6 inch neck, 235 CFM each, NC 29, maximum total pressure 0.093 in. w.g. and minimum T50 throw 8 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 6,
+      "cfm": "235",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 29,
+      "max_pressure": "0.093",
+      "min_throw": "8"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      14
+    ]
+  },
+  {
+    "text": "4 SPD diffusers, 24 x 24 in. face, 6 inch neck, 274 CFM each, NC 34, maximum total pressure 0.127 in. w.g. and minimum T50 throw 9 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 6,
+      "cfm": "274",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 34,
+      "max_pressure": "0.127",
+      "min_throw": "9"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      15
+    ]
+  },
+  {
+    "text": "4 SPD diffusers, 24 x 24 in. face, 6 inch neck, 314 CFM each, NC 38, maximum total pressure 0.166 in. w.g. and minimum T50 throw 9 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 6,
+      "cfm": "314",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 38,
+      "max_pressure": "0.166",
+      "min_throw": "9"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      16
+    ]
+  },
+  {
+    "text": "4 SPD diffusers, 24 x 24 in. face, 8 inch neck, 279 CFM each, NC 19, maximum total pressure 0.074 in. w.g. and minimum T50 throw 9 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "279",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 19,
+      "max_pressure": "0.074",
+      "min_throw": "9"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      17
+    ]
+  },
+  {
+    "text": "4 SPD diffusers, 24 x 24 in. face, 8 inch neck, 314 CFM each, NC 23, maximum total pressure 0.093 in. w.g. and minimum T50 throw 9 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "314",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 23,
+      "max_pressure": "0.093",
+      "min_throw": "9"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      18
+    ]
+  },
+  {
+    "text": "4 SPD diffusers, 24 x 24 in. face, 8 inch neck, 349 CFM each, NC 27, maximum total pressure 0.115 in. w.g. and minimum T50 throw 10 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "349",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 27,
+      "max_pressure": "0.115",
+      "min_throw": "10"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      19
+    ]
+  },
+  {
+    "text": "4 SPD diffusers, 24 x 24 in. face, 8 inch neck, 419 CFM each, NC 33, maximum total pressure 0.166 in. w.g. and minimum T50 throw 11 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "419",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 33,
+      "max_pressure": "0.166",
+      "min_throw": "11"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      20
+    ]
+  },
+  {
+    "text": "4 SPD diffusers, 24 x 24 in. face, 8 inch neck, 489 CFM each, NC 38, maximum total pressure 0.226 in. w.g. and minimum T50 throw 12 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "489",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 38,
+      "max_pressure": "0.226",
+      "min_throw": "12"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      21
+    ]
+  },
+  {
+    "text": "4 SPD diffusers, 24 x 24 in. face, 8 inch neck, 558 CFM each, NC 43, maximum total pressure 0.295 in. w.g. and minimum T50 throw 12 ft.",
+    "fields": {
+      "family": "SPD",
+      "qty": 4,
+      "width": 24,
+      "height": 24,
+      "neck": 8,
+      "cfm": "558",
+      "basis": "per_unit",
+      "tolerance": "0",
+      "max_nc": 43,
+      "max_pressure": "0.295",
+      "min_throw": "12"
+    },
+    "warnings": false,
+    "missing": [],
+    "hits": [
+      22
+    ]
+  }
+]
