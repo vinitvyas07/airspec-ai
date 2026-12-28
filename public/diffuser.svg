@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="202" viewBox="0 0 360 202">
+<defs>
+ <linearGradient id="duct" x2="100%"><stop stop-color="#b8dada"/><stop offset=".28" stop-color="#f0faf9"/><stop offset=".74" stop-color="#a9d2d3"/><stop offset="1" stop-color="#91bdc1"/></linearGradient>
+ <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(22)"><path d="M18 0H0V18" stroke="#95b9c6" fill="none" stroke-width=".8"/></pattern>
+ <path id="air" d="M158 105Q103 153 25 144M153 99Q99 144 23 136M145 95Q88 135 19 128"/>
+</defs>
+<rect x="4" y="4" width="352" height="194" fill="url(#grid)" opacity=".52"/>
+<g stroke="#23556b" stroke-linejoin="round" stroke-width="1.25">
+ <path d="M76 92V143M284 92V143M180 5V197" stroke="#6b9ea9" stroke-dasharray="4 4"/>
+ <path d="M61 85L180 38 299 85V91L180 139 61 91Z" fill="#abced4"/>
+ <path d="M61 85L180 38 299 85 180 133Z" fill="#f2fbfc"/>
+ <path d="M73 85L180 43 287 85 180 127Z" fill="#ccdee4"/>
+ <path d="M91 85L180 50 269 85 180 120Z" fill="#a7d1d4"/>
+ <path d="M113 77L180 50 247 77 180 104Z" fill="#e7f5f8"/>
+ <path d="M113 77L180 104 247 77 269 85 180 120 91 85Z" fill="#7baab4"/>
+ <path d="M141 21V74C141 94 219 94 219 74V21" fill="url(#duct)"/>
+ <ellipse cx="180" cy="21" rx="39" ry="14.5" fill="#e9fbf9"/>
+ <ellipse cx="180" cy="21" rx="34" ry="11" fill="#3e687b"/>
+ <path d="M153 28C161 16 199 16 207 28Q180 36 153 28Z" stroke="none" fill="#5b8590"/>
+ <path d="M146 32V72Q147 81 164 83M150 34V71M213 34V75" stroke-width=".8" stroke="#498595" fill="none"/>
+ <path d="M74 151L180 110 286 151V156L180 198 74 156Z" fill="#438588"/>
+ <path d="M74 151L180 110 286 151 180 193Z" fill="#c0efe9" stroke="#23736e"/>
+ <path d="M89 151L180 116 271 151 180 187Z" stroke="#21766e" fill="#92d3ce"/>
+ <g stroke="#05847f" fill="none"><use href="#air"/><use href="#air" transform="translate(360 0) scale(-1 1)"/></g>
+</g>
+</svg>
