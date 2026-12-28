@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+.env
+.env.*
+*.local
+*.log
+*.key
+*.pem
+*.zip
+*.sql
+*.db
+*.sqlite*
+*.tsbuildinfo
+.DS_Store
+sales-data/
+coverage/
